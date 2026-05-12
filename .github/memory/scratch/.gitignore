@@ -1,0 +1,4 @@
+# Ignore all files in scratch directory
+# This keeps active session notes ephemeral and not committed to git
+*
+!.gitignore
